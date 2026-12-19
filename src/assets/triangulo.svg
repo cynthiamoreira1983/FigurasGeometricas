@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 300 220">
+
+    <polygon points="100,20 35,160 265,160"
+        fill="#e3f2fd"
+        stroke="#2196f3"
+        stroke-width="3"/>
+
+    <line x1="100" y1="20" x2="100" y2="160"
+        stroke="red"
+        stroke-width="2"
+        stroke-dasharray="5,5"/>
+
+    <text x="50" y="85" font-size="18">a</text>
+
+    <text x="145" y="180" font-size="18">b</text>
+
+    <text x="195" y="85" font-size="18">c</text>
+
+    <text x="108" y="100" font-size="16"
+        fill="red">h</text>
+
+    <text x="80" y="210" font-size="20">
+        P = a + b + c
+    </text>
+
+</svg>

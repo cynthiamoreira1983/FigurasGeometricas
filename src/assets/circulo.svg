@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 300 200">
+
+    <circle cx="150" cy="85" r="70"
+        fill="#e3f2fd"
+        stroke="#2196f3"
+        stroke-width="3"/>
+
+    <line x1="80" y1="85" x2="220" y2="85"
+        stroke="blue" stroke-width="2"/>
+
+    <line x1="150" y1="85" x2="200" y2="36"
+        stroke="green" stroke-width="3"/>
+
+    <circle cx="150" cy="85" r="3" fill="black"/>
+
+    <text x="175" y="50" font-size="16">r</text>
+
+    <text x="145" y="105" font-size="16">d</text>
+
+    <text x="95" y="185" font-size="20">
+        P = 2πr
+    </text>
+
+</svg>
